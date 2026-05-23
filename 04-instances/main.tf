@@ -36,7 +36,7 @@ module "records" {
 
   records = [
     {
-      name    = "jenkins"
+      name    = ""
       type    = "A"
       ttl     = 1
       records = [module.jenkins.public_ip]
