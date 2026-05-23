@@ -17,5 +17,11 @@ variable "common_tags" {
   
 }
 
+variable "domain_name" {
+    type = string
+    default = "nsrikanth.online"
+  
+}
+
 
 
